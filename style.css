@@ -1,0 +1,185 @@
+/* The Cozy Chapter - Grace Boice */
+
+:root {
+  --cream: #F5EFE6;
+  --oatmeal: #D5C1AA;
+  --mocha: #A58B73;
+  --coffee: #674C3C;
+  --espresso: #38332D;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--espresso);
+  font-family: 'Lora', Georgia, serif;
+  line-height: 1.8;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--coffee);
+  font-weight: 600;
+}
+
+h1 {
+  letter-spacing: -1px;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 18px;
+}
+
+/* Navigation */
+
+.navbar {
+  background-color: var(--espresso);
+  padding: 15px 0;
+}
+
+.navbar-brand img {
+  width: 150px;
+  height: auto;
+}
+
+.navbar .nav-link {
+  color: var(--cream);
+  margin-left: 20px;
+  font-size: 15px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--oatmeal);
+}
+
+/* Homepage */
+
+.hero-section {
+  background-color: var(--oatmeal);
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-top: 25px;
+  box-shadow: 0 8px 25px rgba(56, 51, 45, 0.15);
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  color: var(--coffee);
+}
+
+.lead {
+  font-style: italic;
+  color: var(--coffee);
+}
+
+.introduction {
+  max-width: 800px;
+  margin: auto;
+}
+
+.habit-card {
+  background-color: #FFF9F2;
+  padding: 30px;
+  border-radius: 15px;
+  height: 100%;
+  border: 1px solid var(--oatmeal);
+}
+
+/* Buttons */
+
+.cozy-button {
+  background-color: var(--coffee);
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 25px;
+  margin-top: 12px;
+}
+
+.cozy-button:hover {
+  background-color: var(--espresso);
+  color: white;
+}
+
+/* Journal */
+
+.card {
+  background-color: #FFF9F2;
+  border: 1px solid var(--oatmeal);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(56, 51, 45, 0.08);
+}
+
+.journal-card {
+  transition: transform 0.3s ease;
+}
+
+.journal-card:hover {
+  transform: translateY(-5px);
+}
+
+.journal-card .card-img-top {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 25px;
+}
+
+/* Takeaways */
+
+.tips-image {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(56, 51, 45, 0.12);
+}
+
+.resource-section {
+  background-color: var(--oatmeal);
+  border-radius: 18px;
+}
+
+/* Footer */
+
+footer {
+  background-color: var(--espresso);
+  color: var(--cream);
+  font-size: 13px;
+}
+
+footer p {
+  margin-bottom: 5px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  h1.display-2,
+  h1.display-3 {
+    font-size: 2.7rem;
+  }
+
+  .hero-image {
+    max-height: 350px;
+  }
+
+  .journal-card .card-img-top {
+    height: 300px;
+  }
+
+  .navbar .nav-link {
+    margin-left: 0;
+  }
+}
