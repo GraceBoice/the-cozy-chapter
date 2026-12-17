@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image Viewer | The Cozy Chapter</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../images/logo.png" alt="The Cozy Chapter logo" width="150">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navigation">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="../journal.html">Journal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../takeaways.html">Takeaways</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container text-center py-5">
+    <p class="eyebrow">THE ART OF SLOWING DOWN</p>
+    <h1 class="display-3">A Closer Look</h1>
+    <p class="lead">A moment from our seven-day journal.</p>
+  </header>
+  <main class="container pb-5 text-center">
+    <div class="card p-3 p-md-4 mx-auto" style="max-width:1000px; min-height:240px;">
+      <div id="image-placeholder" style="display:flex; justify-content:center; align-items:center; min-height:200px;"></div>
+    </div>
+    <a href="../journal.html" class="btn cozy-button">Back to Our Journal</a>
+  </main>
+  <footer class="text-center py-4">
+    <p>The Cozy Chapter | Created by Grace Boice</p>
+    <p>CPS110 Final Project · December 2026</p>
+  </footer>
+  <style>
+    #image-placeholder img { max-width:100%; max-height:75vh; height:auto; object-fit:contain; border-radius:12px; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://web-design-fall-2026.mplotkin.workers.dev/js/showImage.js"></script>
+  <script>showImage('#image-placeholder');</script>
+</body>
+</html>
