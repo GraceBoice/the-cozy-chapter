@@ -40,7 +40,7 @@
     <p class="lead">
       A week of books, warm tea, and mindful moments.
     </p>
-    <p>Click any photograph to view the full-size image.</p>
+    <p>Click any photograph to enlarge it without leaving the journal.</p>
   </header>
 
   <main class="container pb-5">
@@ -49,9 +49,9 @@
       <!-- Day 1 -->
       <div class="col-md-6 col-lg-4">
         <div class="card journal-card h-100">
-          <a href="images/day1-large.jpg">
+          <button type="button" class="border-0 p-0 bg-transparent w-100" data-bs-toggle="modal" data-bs-target="#photoModal" data-photo="images/day1-large.jpg" aria-label="View full-size photograph">
             <img src="images/day1-small.jpg" class="card-img-top" alt="An open book and a mug while sitting among striped pillows">
-          </a>
+          </button>
           <div class="card-body">
             <p class="eyebrow">DAY 01</p>
             <h2 class="h4">A Fresh Start</h2>
@@ -63,9 +63,9 @@
       <!-- Day 2 -->
       <div class="col-md-6 col-lg-4">
         <div class="card journal-card h-100">
-          <a href="images/day2-large.jpg">
+          <button type="button" class="border-0 p-0 bg-transparent w-100" data-bs-toggle="modal" data-bs-target="#photoModal" data-photo="images/day2-large.jpg" aria-label="View full-size photograph">
             <img src="images/day2-small.jpg" class="card-img-top" alt="An open book resting on a bed beside a glowing candle">
-          </a>
+          </button>
           <div class="card-body">
             <p class="eyebrow">DAY 02</p>
             <h2 class="h4">A Quiet Evening</h2>
@@ -77,9 +77,9 @@
       <!-- Day 3 -->
       <div class="col-md-6 col-lg-4">
         <div class="card journal-card h-100">
-          <a href="images/day3-large.jpg">
+          <button type="button" class="border-0 p-0 bg-transparent w-100" data-bs-toggle="modal" data-bs-target="#photoModal" data-photo="images/day3-large.jpg" aria-label="View full-size photograph">
             <img src="images/day3-small.jpg" class="card-img-top" alt="A person holding a stack of paperback books">
-          </a>
+          </button>
           <div class="card-body">
             <p class="eyebrow">DAY 03</p>
             <h2 class="h4">Between the Pages</h2>
@@ -91,9 +91,9 @@
       <!-- Day 4 -->
       <div class="col-md-6 col-lg-4">
         <div class="card journal-card h-100">
-          <a href="images/day4-large.jpg">
+          <button type="button" class="border-0 p-0 bg-transparent w-100" data-bs-toggle="modal" data-bs-target="#photoModal" data-photo="images/day4-large.jpg" aria-label="View full-size photograph">
             <img src="images/day4-small.jpg" class="card-img-top" alt="A ceramic mug of tea beside an open book on a textured blanket">
-          </a>
+          </button>
           <div class="card-body">
             <p class="eyebrow">DAY 04</p>
             <h2 class="h4">A Moment of Comfort</h2>
@@ -105,9 +105,9 @@
       <!-- Day 5 -->
       <div class="col-md-6 col-lg-4">
         <div class="card journal-card h-100">
-          <a href="images/day5-large.jpg">
+          <button type="button" class="border-0 p-0 bg-transparent w-100" data-bs-toggle="modal" data-bs-target="#photoModal" data-photo="images/day5-large.jpg" aria-label="View full-size photograph">
             <img src="images/day5-small.jpg" class="card-img-top" alt="A hand holding a white ceramic mug beside an open book">
-          </a>
+          </button>
           <div class="card-body">
             <p class="eyebrow">DAY 05</p>
             <h2 class="h4">Making Time for Myself</h2>
@@ -119,9 +119,9 @@
       <!-- Day 6 -->
       <div class="col-md-6 col-lg-4">
         <div class="card journal-card h-100">
-          <a href="images/day6-large.jpg">
+          <button type="button" class="border-0 p-0 bg-transparent w-100" data-bs-toggle="modal" data-bs-target="#photoModal" data-photo="images/day6-large.jpg" aria-label="View full-size photograph">
             <img src="images/day6-small.jpg" class="card-img-top" alt="A cream-colored mug of tea and an open novel on soft bedding">
-          </a>
+          </button>
           <div class="card-body">
             <p class="eyebrow">DAY 06</p>
             <h2 class="h4">The Little Things</h2>
@@ -133,9 +133,9 @@
       <!-- Day 7 -->
       <div class="col-md-6 col-lg-4">
         <div class="card journal-card h-100">
-          <a href="images/day7-large.jpg">
+          <button type="button" class="border-0 p-0 bg-transparent w-100" data-bs-toggle="modal" data-bs-target="#photoModal" data-photo="images/day7-large.jpg" aria-label="View full-size photograph">
             <img src="images/day7-small.jpg" class="card-img-top" alt="Day seven of the reading and tea challenge">
-          </a>
+          </button>
           <div class="card-body">
             <p class="eyebrow">DAY 07</p>
             <h2 class="h4">The Final Chapter</h2>
@@ -160,6 +160,27 @@
     <p>CPS110 Final Project · December 2026</p>
   </footer>
 
+  <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoTitle" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5 m-0" id="photoTitle">Journal photograph</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="fullPhoto" class="img-fluid" style="max-height:75vh; object-fit:contain;" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('photoModal').addEventListener('show.bs.modal', function (event) {
+      const trigger = event.relatedTarget;
+      const photo = document.getElementById('fullPhoto');
+      photo.src = trigger.dataset.photo;
+      photo.alt = trigger.querySelector('img').alt;
+    });
+  </script>
 </body>
 </html>
